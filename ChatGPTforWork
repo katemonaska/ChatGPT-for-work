@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Generative AI @ Gallagher - Poster</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f6f8;
+      color: #222;
+    }
+    .poster {
+      max-width: 1100px;
+      margin: auto;
+      background: #fff;
+      padding: 40px;
+      border-radius: 16px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+    }
+    h1, h2, h3 {
+      color: #004080;
+      margin-top: 0;
+    }
+    h1 {
+      text-align: center;
+      font-size: 2.5em;
+    }
+    .section {
+      margin-bottom: 32px;
+    }
+    .icons {
+      font-size: 1.3em;
+      margin-right: 6px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: left;
+      font-size: 0.95em;
+    }
+    th {
+      background: #004080;
+      color: white;
+    }
+    .highlight {
+      background: #e8f2ff;
+      border-left: 5px solid #004080;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 6px;
+    }
+    .resources a {
+      color: #004080;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .footer {
+      text-align: center;
+      font-size: 0.9em;
+      margin-top: 30px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <div class="poster">
+    <h1>🚀 Generative AI @ Gallagher</h1>
+    <h3 style="text-align:center;">Key Takeaways for Using ChatGPT at Work</h3>
+
+    <div class="section">
+      <h2>🚀 Why Use GenAI?</h2>
+      <ul>
+        <li>Boost productivity: summarise, draft, analyse, brainstorm</li>
+        <li>Accelerate decision-making & research</li>
+        <li>Enhance creativity & communication</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>ChatGPT</h2>
+      <table>
+        <tr>
+          <th>Free / Public</th>
+          <th>Enterprise / Paid</th>
+        </tr>
+        <tr>
+          <td><b>ChatGPT Free</b> – general use, not for sensitive info</td>
+          <td><b>ChatGPT Enterprise</b> – secure, private, safe for sensitive data</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="section">
+      <h2>🧭 Responsible AI @ Gallagher</h2>
+      <div class="highlight">
+        <ul>
+          <li>No sensitive data in public AI tools.</li>
+          <li>Review outputs for <b>accuracy, bias, copyright</b>.</li>
+          <li>Report incidents immediately via IS Portal.</li>
+          <li><b>Human-in-the-loop is mandatory</b> for all outputs.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>⚠️ Common Pitfalls & Mitigations</h2>
+      <ul>
+        <li><b>Hallucinations</b> → Verify with trusted sources.</li>
+        <li><b>Bias</b> → Check for stereotypes or skewed perspectives.</li>
+        <li><b>Copyright</b> → Don’t publish AI text/images without review.</li>
+      </ul>
+      <div class="highlight">
+        <b>3-Step Accuracy Checklist:</b>
+        <ol>
+          <li>Cross-check facts</li>
+          <li>Add human judgment</li>
+          <li>Apply Gallagher standards</li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>✍️ Prompting Best Practices</h2>
+      <ul>
+        <li>Be <b>clear, specific, structured</b>.</li>
+        <li>Include <b>context, audience, tone, format</b>.</li>
+        <li>Use iterative prompting: refine, re-ask, combine.</li>
+        <li>Example: “Act as a project manager. Summarise risks in a table with priority ranking.”</li>
+        <li>Cheat tip: Use <b>SHIFT+ENTER</b> for multi-line prompts.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>✅ Next Steps for You</h2>
+      <ul>
+        <li>Try learnings on <b>using ChatGPT for work</b> today.</li>
+        <li>Request <b>Enterprise licence</b> if you can benefit from it in your role.</li>
+        <li>Explore training replays & prompt galleries.</li>
+      </ul>
+    </div>
+
+    <div class="section resources">
+      <h2>🔗 Resources</h2>
+      <ul>
+        <li>Gallagher AI Usage Policy</li>
+        <li><a href="https://academy.openai.com/home/collections/chatgpt-at-work-2025-02-14">OpenAI: ChatGPT at Work</a></li>
+        <li>IS Portal: Request licences, agents, or report incidents</li>
+      </ul>
+    </div>
+
+    <div class="footer">
+      © Gallagher Group | 2025
+    </div>
+  </div>
+</body>
+</html>
